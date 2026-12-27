@@ -33,9 +33,7 @@ SELECT salesman_id AS ID,
        'Salesman' AS type
 FROM salesman
 WHERE city = 'London'
-
 UNION
-
 SELECT customer_id AS ID,
        cust_name AS name,
        'Customer' AS type
